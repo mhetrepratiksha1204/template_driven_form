@@ -18,7 +18,7 @@
               
               ngModel>
               <strong class="text-danger" *ngIf="UserName.touched && UserName.hasError('required')">Username is required</strong>
-              <strong class="text-danger" *ngIf="UserName.dirty && UserName.hasError('minlength')">Username must contain at least 3 characters.</strong>
+              <strong class="text-danger" *ngIf="UserName.dirty && UserName.hasError('minlength')">Username must contain at least 5 characters.</strong>
               <strong class="danger" *ngIf="UserName.dirty && UserName.hasError('pattern')">mini character 3 </strong>
               </div>
 
